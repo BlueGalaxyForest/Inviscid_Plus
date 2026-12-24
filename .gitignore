@@ -3,3 +3,5 @@
 refs
 vendor
 .cargo
+.search_index
+.vscode
